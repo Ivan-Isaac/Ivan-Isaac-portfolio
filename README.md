@@ -1,16 +1,39 @@
-# React + Vite
+# Ivan Isaac Lupang — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A portfolio of Ivan Isaac Lupang, a Software Engineering graduate from Universiti Malaysia Sarawak (UNIMAS) with a background in Electrical & Electronic Engineering, focused on applied AI, backend security, and cross-platform systems.
 
-Currently, two official plugins are available:
+## Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Portfolio](https://ivan-isaac-portfolio-zeta.vercel.app/)
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** React + Vite
+- **Styling:** Tailwind CSS v4
+- **Icons:** Lucide React
+- **Deployment:** Vercel
 
-## Expanding the Oxlint configuration
+## Local Development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Ivan-Isaac/Ivan-Isaac-portfolio.git
+   cd Ivan-Isaac-portfolio
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   
+4. **Start the development server:**
+   ```bash
+   npm run dev
+
+5. **Build for production:**
+   ```bash
+   npm run build
+
+## Contact
+- Email: ivanisaacwork20@gmail.com
+- [LinkedIn](linkedin.com/in/ivan-isaac-lupang-0018b4255)
+- [GitHub](github.com/ivan-isaac)
+
